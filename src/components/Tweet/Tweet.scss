@@ -1,0 +1,82 @@
+.tweet {
+  position: relative;
+  padding: 20px 24px;
+  margin: 100px auto;
+  max-width: 520px;
+  background: linear-gradient(145deg, #ffffff, #f9f9ff); // sutil gradiente
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 10px 24px rgba(29,161,242,0.3); // resplandor azul
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding: 6px 0;
+    border-bottom: 1px solid #e6ecf0;
+
+    h5 {
+      margin: 0;
+      padding-left: 8px;
+      font-size: 19px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #1da1f2, #6f42c1); // gradiente azul-morado
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        letter-spacing: 1px; // efecto sutil en hover
+      }
+    }
+
+    svg {
+      font-size: 22px;
+      color: #999;
+      transition: transform 0.3s ease, fill 0.3s ease, color 0.3s ease;
+
+      &:hover {
+        cursor: pointer;
+        transform: rotate(15deg) scale(1.2);
+        color: #e0245e;
+        fill: #e0245e;
+      }
+    }
+  }
+
+  &__content {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+    margin-bottom: 14px;
+    font-family: "Segoe UI", Roboto, sans-serif;
+
+    // efecto de resaltar links
+    a {
+      color: #1da1f2;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #6f42c1;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__date {
+    font-size: 13px;
+    color: #777;
+    text-align: right;
+    font-style: italic;
+    letter-spacing: 0.3px;
+  }
+}
