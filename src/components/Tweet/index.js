@@ -1,1 +1,1 @@
-import Tweet from "../Tweet/Tweet";
+export { default } from "./Tweet";

@@ -1,5 +1,5 @@
 import React from "react";
-import TwitterLogo from "../../assets/img/logo-twitter.jpg"; // corregido nombre
+import TwitterLogo from "../../assets/img/twitter-logo.png"; // corregido nombre
 import "./Header.scss";
 
 export default function Header() {

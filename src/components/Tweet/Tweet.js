@@ -4,22 +4,22 @@ import DeleteTwoToneIcon from "@mui/icons-material/DeleteTwoTone";
 import moment from "moment";
 import "./Tweet.scss";
 
-export default function Tweet({ tweet, index, deleteTweet }) {
-  const { name, tweet: tweetText, time } = tweet;
+export default function Tweet(props) {
+  const {
+    tweet: { name, tweet, time },
+    index,
+    deleteTweet,
+  } = props;
 
   return (
     <Card className="tweet">
       <CardContent>
         <div className="tweet__header">
-          <h5>{name}</h5>
-          {/* ✅ Ahora borra de verdad */}
-          <DeleteTwoToneIcon 
-            onClick={() => deleteTweet(index)} 
-            className="delete-icon"
-          />
+          <h5>@{name}</h5>
+          <DeleteTwoToneIcon onClick={() => deleteTweet(index)} />
         </div>
-        <p>{tweetText}</p>
-        <div className="tweet__date-add-tweet">
+        <p>{tweet}</p>
+        <div className="tweet__date">
           {moment(time).format("DD/MM/YYYY HH:mm")}
         </div>
       </CardContent>
